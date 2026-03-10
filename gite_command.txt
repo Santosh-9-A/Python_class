@@ -1,0 +1,13 @@
+git init
+git add .
+git commit -m"push message"
+git branch -m main
+git remote add origin https://github.com/Santosh-9-A/Python_class.git
+git push origin main
+
+
+git init
+git add .
+git commit -m"YOur message"
+git branch -m main
+git push origin main
