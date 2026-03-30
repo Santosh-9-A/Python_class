@@ -83,7 +83,7 @@ def calculate(command):
         
         if "add" in command or "+" in command or "plus" in command or "addition" in command or "sum" in command : 
             
-            numbers = [float(n) for n in command.split() if n.replace('.',"",1).isdigit() ]
+                
             result = sum(numbers)
             
         elif "subtract" in command or "-" in command or "minus" in command or "deduce" in command :
